@@ -1,0 +1,346 @@
+{
+  "repository": "https://github.com/c1theo/bespokeworks-benchmark-records",
+  "release_tag": "v2026.12.24",
+  "release_date_utc": "2026-12-24",
+  "authors": "Theo Coleman, Deen Aslam, Kristiyan Andreev (BespokeWorks AI Limited, United Kingdom)",
+  "contact": "theo@bespokeworks.ai",
+  "license": "CC-BY-4.0",
+  "ip_isolation_policy": "Verification artifacts, witness files, coordinate bundles, prediction CSVs, standalone verifiers, and compiled preprints ONLY. Zero proprietary solver or model training source code.",
+  "total_assets": 37,
+  "total_bytes": 177291885,
+  "assets": [
+    {
+      "category": "preprint_pdf",
+      "id": "P01",
+      "filename": "P01_RelBench_OpalPay_Ecom_Preprint.pdf",
+      "bytes": 302846,
+      "sha256": "c218a10afe7a514c08a92fb970734f09b0bbcf59a5cd2782b44ec793630c24bd",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/P01_RelBench_OpalPay_Ecom_Preprint.pdf",
+      "description": "Stanford RelBench v3.1.0 (5x #1 Records: 4/4 E-Commerce Sweep + rel-event/user-ignore 89.83%; 21/21 Clf+Reg PASS)"
+    },
+    {
+      "category": "preprint_pdf",
+      "id": "P02",
+      "filename": "P02_Ecommerce_Uplift_Hawkes_NBR_Preprint.pdf",
+      "bytes": 331860,
+      "sha256": "dae2c1cd9f5e929b116a09257173acdfc07b9bd2332997effa7f9872fab498c0",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/P02_Ecommerce_Uplift_Hawkes_NBR_Preprint.pdf",
+      "description": "E-Commerce Uplift & Hawkes NBR (BW-DR-QINI #1/12 Criteo 0.09360 & Hillstrom; BW-NBR-HAWKES 4/4 #1 Sweep)"
+    },
+    {
+      "category": "preprint_pdf",
+      "id": "P03",
+      "filename": "P03_OpalPay_BAF_Delayed_CRC_Preprint.pdf",
+      "bytes": 251713,
+      "sha256": "320a4f2549921dc069e61bffb4a548956d39f7406cee418b1fd025f07f250273",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/P03_OpalPay_BAF_Delayed_CRC_Preprint.pdf",
+      "description": "Bank Account Fraud Delayed Conformal Risk Control (6.90x BAF Variant IV Fairness Recovery +5.24 pp TPR)"
+    },
+    {
+      "category": "preprint_pdf",
+      "id": "P04",
+      "filename": "P04_Cambridge_Wales_LJ_BLJ_Clusters_Preprint.pdf",
+      "bytes": 278181,
+      "sha256": "d9788d93ddcee9b6a4f6d3a9e9b5cddc7e6c465b2c00ae5708c6d3f0804fffcc",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/P04_Cambridge_Wales_LJ_BLJ_Clusters_Preprint.pdf",
+      "description": "Cambridge Cluster Database (36 70-Digit Certified LJ/BLJ Global Minima, Delta E = -0.489184)"
+    },
+    {
+      "category": "preprint_pdf",
+      "id": "P05",
+      "filename": "P05_MIT_Sloane_HighD_Sphere_Packings_Preprint.pdf",
+      "bytes": 247929,
+      "sha256": "39eb138c51d5cbcdd0a1b82b93c7e1d3d2863ae5adbf5409f49c21f974fafbfc",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/P05_MIT_Sloane_HighD_Sphere_Packings_Preprint.pdf",
+      "description": "MIT/Sloane High-Dimensional Spherical Codes (101 WRs 3D-24D incl. 3 24D Leech WRs + 8 Cambridge Thomson WRs)"
+    },
+    {
+      "category": "preprint_pdf",
+      "id": "P06",
+      "filename": "P06_Monash_MAPF_1M_World_Records_Preprint.pdf",
+      "bytes": 247097,
+      "sha256": "f16f79ec5641aef59cfb7cb4a3bb480cbd41f7af5faf8b4541724070de49bb14",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/P06_Monash_MAPF_1M_World_Records_Preprint.pdf",
+      "description": "Monash MovingAI MAPF Tracker (1,000,195 Exact LB WRs + 26,806 UB WRs = 1,027,001 WRs, 33/33 Maps)"
+    },
+    {
+      "category": "preprint_pdf",
+      "id": "P07",
+      "filename": "P07_Packomania_4580_Circle_Packings_Preprint.pdf",
+      "bytes": 281363,
+      "sha256": "4a49d07f50da1801493484aefe319db56ed56a04ce42e0d5e6101b1750967482",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/P07_Packomania_4580_Circle_Packings_Preprint.pdf",
+      "description": "Packomania Circle & Hypersphere Packings (4,580 50-Digit Interval-Verified WRs across 32 Families)"
+    },
+    {
+      "category": "preprint_pdf",
+      "id": "P08",
+      "filename": "P08_FMM_128_Syzygy_Bilinear_Schemes_Preprint.pdf",
+      "bytes": 278968,
+      "sha256": "30fd27269da782c2937c8e222c8f0a96dc68c5b1593df151c39dec186c62b711",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/P08_FMM_128_Syzygy_Bilinear_Schemes_Preprint.pdf",
+      "description": "Fast Matrix Multiplication (128 Exact Ternary ZT Schemes, 33 Any-Rank WRs, -25,639 Naive Additions)"
+    },
+    {
+      "category": "preprint_pdf",
+      "id": "P09",
+      "filename": "P09_Scope3_ExioML_CQR_VoI_Preprint.pdf",
+      "bytes": 253638,
+      "sha256": "bdac9fe25a04c4a1f0795f9560cbabe26b1eb67105ed6855a0b173a47afec542",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/P09_Scope3_ExioML_CQR_VoI_Preprint.pdf",
+      "description": "Scope 3 Carbon Accounting on ExioML (0.9850 RMSLE, 90.06% Mondrian CQR Coverage, 3.21x VoI CI Collapse)"
+    },
+    {
+      "category": "preprint_pdf",
+      "id": "P10",
+      "filename": "P10_Erdos36_Epigraph_FFT_PDHG_Preprint.pdf",
+      "bytes": 292594,
+      "sha256": "998ba8264fec2ff7e9d104eec9c65b05858fc3112977c02365798dd957195d1c",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/P10_Erdos36_Epigraph_FFT_PDHG_Preprint.pdf",
+      "description": "Erdos Minimum Overlap Problem #36 (Certified M <= 0.38086692561976167428 at N=1,048,576, 80-Digit CRT NTT)"
+    },
+    {
+      "category": "preprint_pdf",
+      "id": "P11",
+      "filename": "P11_SpecLABS_93_Binary_Sequence_WRs_Preprint.pdf",
+      "bytes": 253404,
+      "sha256": "86c463bddf7f6c2aa4b77cfc286dd8906d76e077711a802cfca4babe3deb138b",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/P11_SpecLABS_93_Binary_Sequence_WRs_Preprint.pdf",
+      "description": "Low Autocorrelation Binary Sequences (93 Certified 2026 WRs across N=108..496, -20,936 Energy)"
+    },
+    {
+      "category": "preprint_pdf",
+      "id": "P12",
+      "filename": "P12_Warehouse_EJOR2020_JOBPRP_Preprint.pdf",
+      "bytes": 236062,
+      "sha256": "e1618f81743dc2a239454093c2ff4e4ff2ca954d369a76fe395f70ecea0b50d6",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/P12_Warehouse_EJOR2020_JOBPRP_Preprint.pdf",
+      "description": "Briant et al. (EJOR 2020) Warehouse JOBPRP (64 Newly Proven Global Optima + 136 New BKSs)"
+    },
+    {
+      "category": "preprint_pdf",
+      "id": "P13",
+      "filename": "P13_Municipal_OR_DARP_CARP_Preprint.pdf",
+      "bytes": 221803,
+      "sha256": "51e8ec66fc7da9feb0535b88194945b09bfa23cab171f273e347dfe0e0db3cc0",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/P13_Municipal_OR_DARP_CARP_Preprint.pdf",
+      "description": "License-Free HiGHS Municipal OR (41 Proven DARP Global Optima + 7/10 CARP Wins over Vidal 2017 UHGS)"
+    },
+    {
+      "category": "verification_archive",
+      "id": "LB01_Clf",
+      "filename": "preds_bw_rel_prism_v9_classification.zip",
+      "bytes": 11972396,
+      "sha256": "01b24cc222862300c5d848dcae11ec8df4d5588d3db95906fe1b0861f53e7944",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/preds_bw_rel_prism_v9_classification.zip",
+      "description": "Stanford RelBench v3.1.0 Classification Predictions (12/12 PASS, Mean AUROC 77.81%, 2x #1)"
+    },
+    {
+      "category": "verification_archive",
+      "id": "LB01_Reg",
+      "filename": "preds_bw_rel_prism_v9_regression.zip",
+      "bytes": 5017751,
+      "sha256": "b29db48aae3920b64eeb903da09e2466f831346e384baa18c0cca736bb45de6e",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/preds_bw_rel_prism_v9_regression.zip",
+      "description": "Stanford RelBench v3.1.0 Regression Predictions (9/9 PASS, Mean nMAE 30.05%, #1 rel-hm/item-sales 6.12%)"
+    },
+    {
+      "category": "verification_archive",
+      "id": "LB01_Ecom",
+      "filename": "preds_bw_rel_prism_v9_ecom_recommendation_wrs.zip",
+      "bytes": 12714363,
+      "sha256": "0dd6473974abd457afa5106a2ef9e807755ae40aeac08cefe9213aefc77f8ba6",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/preds_bw_rel_prism_v9_ecom_recommendation_wrs.zip",
+      "description": "Stanford RelBench v3.1.0 E-Commerce Recommendation WRs (2/2 #1: rel-amazon 3.60%, rel-hm 3.36%)"
+    },
+    {
+      "category": "verification_archive",
+      "id": "LB02_Monash_LB",
+      "filename": "BW-PRISM-MAPF-Exact-LB-Master-v4.zip",
+      "bytes": 46045047,
+      "sha256": "6b5be41286a0d278a7592129024e2c87f87e7705d2c3670a6e40b1bd17ff40e8",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/BW-PRISM-MAPF-Exact-LB-Master-v4.zip",
+      "description": "Monash MAPF Tracker Exact Lower-Bound Master v4 (1,000,195 Certified LB WRs, +58,632,953 pts, 33/33 Maps)"
+    },
+    {
+      "category": "verification_archive",
+      "id": "LB03_Wales_LJ",
+      "filename": "BW_PRISM_CAMBRIDGE_WALES_LJ_BLJ_MASTER_W3_2026-12-21.zip",
+      "bytes": 3017108,
+      "sha256": "471d6206a62f06a1abe12d61300f711738170d63ea5889e8308646f1ae23e3e9",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/BW_PRISM_CAMBRIDGE_WALES_LJ_BLJ_MASTER_W3_2026-12-21.zip",
+      "description": "Cambridge Cluster Database 36 70-Digit Certified LJ/BLJ Global Minima (Coordinates Only)"
+    },
+    {
+      "category": "verification_archive",
+      "id": "LB03_Wales_Thomson",
+      "filename": "BW-PRISM-SPHERE-Cambridge-Wales-2026-MASTER-v2-WRs-Coordinates-Only.zip",
+      "bytes": 1456519,
+      "sha256": "8f787db575f8834f28b3e361857502d2878540ce8f23db1db47ef3dba969e25f",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/BW-PRISM-SPHERE-Cambridge-Wales-2026-MASTER-v2-WRs-Coordinates-Only.zip",
+      "description": "Cambridge Cluster Database 8 65-Digit Certified Thomson s=1 Minima (Coordinates Only)"
+    },
+    {
+      "category": "verification_archive",
+      "id": "LB04_MIT_Sloane",
+      "filename": "BW-PRISM-TAMMES-All-101-MIT-Sloane-WRs-3D-to-24D-Coordinates-Only.zip",
+      "bytes": 14233689,
+      "sha256": "1e057b5df1c0a18f5a2637f1f2ed9bfc968a9e378204f522d48b09361a365280",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/BW-PRISM-TAMMES-All-101-MIT-Sloane-WRs-3D-to-24D-Coordinates-Only.zip",
+      "description": "MIT Cohn / Sloane 101 Certified Spherical Code WRs across 3D to 24D (Coordinates Only)"
+    },
+    {
+      "category": "verification_archive",
+      "id": "LB06_FMM",
+      "filename": "BW-PRISM-TENSOR_MASTER_ZT_WRS_W3_2026-12-21.zip",
+      "bytes": 959990,
+      "sha256": "688e4087d81238c9508ebfaa146e00e0dd2c06ec46e298d6e1d1be8063fcc632",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/BW-PRISM-TENSOR_MASTER_ZT_WRS_W3_2026-12-21.zip",
+      "description": "FMM Registry 128 Exact Ternary (ZT) Schemes (33 Any-Rank WRs, -25,639 Naive Additions)"
+    },
+    {
+      "category": "verification_archive",
+      "id": "LB07_ExioML",
+      "filename": "exioml_scope3_verified_results.json",
+      "bytes": 16494,
+      "sha256": "31c8b94459f2655dee368536567100713d91ac6ebe2011cb766a7c7acf81e25f",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/exioml_scope3_verified_results.json",
+      "description": "ExioML Scope 3 Verified Benchmark Results JSON (0.9850 RMSLE, 90.06% CQR, 3.21x VoI)"
+    },
+    {
+      "category": "verification_archive",
+      "id": "LB08_SpecLABS",
+      "filename": "BW_PRISM_SPECLABS_TC_MASTER_WR_SUBMISSION_W4.zip",
+      "bytes": 112552,
+      "sha256": "3509ca5ec42793b18fac135097d707bd6d2e986d249563b4954519ef8a12716f",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/BW_PRISM_SPECLABS_TC_MASTER_WR_SUBMISSION_W4.zip",
+      "description": "SpecLABS 93 Certified 2026 Binary Sequence Witnesses (N=108..496, -20,936 Energy)"
+    },
+    {
+      "category": "verification_archive",
+      "id": "LB09_GSCOP",
+      "filename": "BW-PRISM-WMS-EJOR2020-Verified-Solutions.zip",
+      "bytes": 318269,
+      "sha256": "b0a056a68b182441ca71c629cf4e8f85caf86a5b84ff66de21e91441557d7d30",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/BW-PRISM-WMS-EJOR2020-Verified-Solutions.zip",
+      "description": "G-SCOP EJOR 2020 JOBPRP 150/150 Verified Solutions + Standalone Independent Verifiers"
+    },
+    {
+      "category": "verification_archive",
+      "id": "LB10_Erdos36",
+      "filename": "MOONSHOT4_CERTIFIED_WITNESSES_ONLY.zip",
+      "bytes": 3792293,
+      "sha256": "bf34d9ee0eea2c8ef486f5ac83a11cbc0099bd8f78a8d4237f0910aa97d9afac",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/MOONSHOT4_CERTIFIED_WITNESSES_ONLY.zip",
+      "description": "Erdos #36 Exact 80-Digit Certified Rational Witnesses (N=1,048,576, M <= 0.38086692561976167428)"
+    },
+    {
+      "category": "verification_archive",
+      "id": "CVRPLIB_XL",
+      "filename": "BespokeWorks_CVRPLIB_XL_FINAL_SUBMISSION_2026-12-23.zip",
+      "bytes": 16458,
+      "sha256": "91af895db5ee12cfe7f38620eb3923181bbdbc3ee9a3bd1b26304ff120d3f16d",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/BespokeWorks_CVRPLIB_XL_FINAL_SUBMISSION_2026-12-23.zip",
+      "description": "CVRPLIB XL Verified World Record Solution XL-n5288-k1246.sol (Cost 1,957,615, -17 Improvement)"
+    },
+    {
+      "category": "packomania_wave_archive",
+      "id": "LB05_Packomania_W1+W2",
+      "filename": "packomania_559_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "bytes": 5482098,
+      "sha256": "3e542e6a009bbe2941c090b75cd056d14d39fd4a5fbe77bd5058697fc2918eff",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/packomania_559_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "description": "Packomania W1+W2 (already sent Dec 19) (559 50-Digit Interval-Verified .pck Records, Coordinates Only)"
+    },
+    {
+      "category": "packomania_wave_archive",
+      "id": "LB05_Packomania_W3",
+      "filename": "packomania_wave3_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "bytes": 13726271,
+      "sha256": "7cc875143aa76dd8fc14c48bfe997a6d40df428b3d28f55608e79f838e694cf1",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/packomania_wave3_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "description": "Packomania W3 (529 50-Digit Interval-Verified .pck Records, Coordinates Only)"
+    },
+    {
+      "category": "packomania_wave_archive",
+      "id": "LB05_Packomania_W4",
+      "filename": "packomania_wave4_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "bytes": 9232402,
+      "sha256": "c8580021f6f57a683b89af5c356bd1ae4bdf31a1c70e08ed2924d4313a0217e8",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/packomania_wave4_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "description": "Packomania W4 (373 50-Digit Interval-Verified .pck Records, Coordinates Only)"
+    },
+    {
+      "category": "packomania_wave_archive",
+      "id": "LB05_Packomania_W5",
+      "filename": "packomania_wave5_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "bytes": 8306118,
+      "sha256": "e4145fcad100c8382a8c07cd029a4e82156412cb0072431f746bfcbb49844fcc",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/packomania_wave5_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "description": "Packomania W5 (1556 50-Digit Interval-Verified .pck Records, Coordinates Only)"
+    },
+    {
+      "category": "packomania_wave_archive",
+      "id": "LB05_Packomania_W6",
+      "filename": "packomania_wave6_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "bytes": 2285457,
+      "sha256": "423b73a97fa4c220d68cd0f83468e1aa8de9898ca227375900e36cf900fcac69",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/packomania_wave6_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "description": "Packomania W6 (256 50-Digit Interval-Verified .pck Records, Coordinates Only)"
+    },
+    {
+      "category": "packomania_wave_archive",
+      "id": "LB05_Packomania_W7",
+      "filename": "packomania_wave7_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "bytes": 1728803,
+      "sha256": "19259a4d36f8dc2f351c7b469609b4eb82effbd49b1f83d038a686bec8c9d654",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/packomania_wave7_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "description": "Packomania W7 (82 50-Digit Interval-Verified .pck Records, Coordinates Only)"
+    },
+    {
+      "category": "packomania_wave_archive",
+      "id": "LB05_Packomania_W8",
+      "filename": "packomania_wave8_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "bytes": 5891525,
+      "sha256": "e893b22a1bd510580d936fc5b8a072b085530b7d4a0555d958bb24008f273511",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/packomania_wave8_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "description": "Packomania W8 (555 50-Digit Interval-Verified .pck Records, Coordinates Only)"
+    },
+    {
+      "category": "packomania_wave_archive",
+      "id": "LB05_Packomania_W9",
+      "filename": "packomania_wave9_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "bytes": 3398722,
+      "sha256": "c0f425ceaa61cda1b77154c152b7685bc627f9b7afcc0f1f254b9e893a264b79",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/packomania_wave9_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "description": "Packomania W9 (167 50-Digit Interval-Verified .pck Records, Coordinates Only)"
+    },
+    {
+      "category": "packomania_wave_archive",
+      "id": "LB05_Packomania_W10",
+      "filename": "packomania_wave10_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "bytes": 3609043,
+      "sha256": "5660c9d820957915a8bded18c9ec363dd914c425f49c5249aa586ecd169b6c92",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/packomania_wave10_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "description": "Packomania W10 (96 50-Digit Interval-Verified .pck Records, Coordinates Only)"
+    },
+    {
+      "category": "packomania_wave_archive",
+      "id": "LB05_Packomania_W11",
+      "filename": "packomania_wave11_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "bytes": 5397447,
+      "sha256": "64902459e5444f076b130e2964a6dc6930be3ab8cfe606031197555c563ba5f6",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/packomania_wave11_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "description": "Packomania W11 (152 50-Digit Interval-Verified .pck Records, Coordinates Only)"
+    },
+    {
+      "category": "packomania_wave_archive",
+      "id": "LB05_Packomania_W12",
+      "filename": "packomania_wave12_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "bytes": 15083612,
+      "sha256": "0c142ab6540393268a8c05960bf71d5226c53febafad588027b424988fe5e1b9",
+      "url": "https://github.com/c1theo/bespokeworks-benchmark-records/releases/download/v2026.12.24/packomania_wave12_WRs_pck_TheoColeman_BespokeWorksAI.zip",
+      "description": "Packomania W12 (255 50-Digit Interval-Verified .pck Records, Coordinates Only)"
+    }
+  ]
+}
