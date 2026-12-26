@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "BespokeWorks AI: Verified Global Benchmark Records, Witness Archives, and Technical Preprints"
+message: "If you use these verification archives, benchmark reports, or technical preprints, please cite this repository as below."
+type: dataset
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd, Birmingham, United Kingdom"
+    email: "theo@bespokeworks.ai"
+  - family-names: Aslam
+    given-names: Deen
+    affiliation: "BespokeWorks AI Ltd, Birmingham, United Kingdom"
+  - family-names: Andreev
+    given-names: Kristiyan
+    affiliation: "BespokeWorks AI Ltd, Birmingham, United Kingdom"
+repository-code: "https://github.com/c1theo/bespokeworks-benchmark-records"
+url: "https://bespokeworks.ai"
+license: CC-BY-4.0
+version: "2026.12.26"
+date-released: "2026-12-26"
+keywords:
+  - benchmark
+  - operations-research
+  - mathematical-optimization
+  - formal-verification
+  - scientific-ai
+  - reproducibility
